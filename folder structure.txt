@@ -1,0 +1,15 @@
+project/
+│
+├── index.php
+├── routes.php
+│
+├── Controller/
+│   └── MainController.php
+│   └── UserController.php
+│
+├── View/
+│   ├── home.php
+│   ├── about.php
+│   └── registerPage.php
+│
+└── docker-compose.yml
